@@ -37,6 +37,8 @@ config: dict[str, dict[str, t.Any]] = {
         "MC_DOCKER_IMAGE": "pgsty/mc:RELEASE.2026-09-16T00-00-00Z",
         "GATEWAY": None,
         "DISCOVERY_BUCKET_NAME": "{% if 'discovery' in PLUGINS %}discoveryuploads{% endif %}",  # noqa: E501
+        "BUCKET_IS_PUBLIC": True,
+        "DISCOVERY_BUCKET_IS_PUBLIC": True,
     },
     "unique": {
         "AWS_SECRET_ACCESS_KEY": "{{ 24|random_string }}",
