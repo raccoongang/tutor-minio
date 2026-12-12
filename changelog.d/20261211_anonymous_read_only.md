@@ -1,1 +1,0 @@
-- [Security] Allow anonymous users only to read objects in the common and discovery buckets: no listing, uploads, overwrites or deletes. The buckets used to get the `public` policy, which allows all of these. The next `init` resets the policy of existing buckets. (by @raccoongang)
