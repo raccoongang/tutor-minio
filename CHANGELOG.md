@@ -19,6 +19,11 @@ instructions, because git commits are used to generate release notes:
 
 <!-- scriv-insert-here -->
 
+<a id='changelog-22.0.1'></a>
+## v22.0.1 (2026-12-12)
+
+- [Security] Allow anonymous users only to read objects in the common and discovery buckets: no listing, uploads, overwrites or deletes. The buckets used to get the `public` policy, which allows all of these. The next `init` resets the policy of existing buckets. (by @raccoongang)
+
 <a id='changelog-22.0.0'></a>
 ## v22.0.0 (2026-08-06)
 
